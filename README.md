@@ -1,6 +1,15 @@
-# Leaflume lead research
+<p align="center">
+  <img src="assets/leaflume-logo.png" alt="Leaflume" width="520">
+</p>
 
-Finds UK trade businesses with **no independent website**, verifies them, and prepares TPS/CTPS screening files.
+<h1 align="center">Leaflume lead research</h1>
+
+<p align="center">
+  Finds UK trade businesses with <b>no independent website</b>, verifies them, and prepares TPS/CTPS screening files.
+</p>
+
+---
+
 Run commands from the project folder in PowerShell. If Windows resolves `python` to an unavailable Store alias,
 use the configured `.\.venv\Scripts\python.exe` in its place.
 
