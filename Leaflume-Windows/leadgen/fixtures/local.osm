@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Synthetic offline examples">
+<node id="90000001" version="1" lat="53.796" lon="-1.548">
+<tag k="craft" v="roofer"/><tag k="name" v="Demo Roof 01 Ltd"/>
+<tag k="addr:postcode" v="LS1 1AA"/><tag k="addr:city" v="Leeds"/>
+<tag k="phone" v="0113 496 0001"/><tag k="email" v="office@demo-roof.test"/><tag k="website" v="https://demo-roof.test/"/>
+</node>
+<node id="90000002" version="1" lat="53.818" lon="-1.57">
+<tag k="name" v="Solo Demo Roofing"/><tag k="craft" v="roofer"/>
+<tag k="addr:postcode" v="LS6 1AB"/><tag k="addr:city" v="Leeds"/>
+<tag k="email" v="hello@solo.test"/><tag k="phone" v="0113 496 0002"/>
+</node>
+<node id="90000003" version="1" lat="51.456" lon="-2.59">
+<tag k="name" v="Demo Kitchens"/><tag k="shop" v="kitchen"/><tag k="addr:city" v="Bristol"/>
+</node></osm>

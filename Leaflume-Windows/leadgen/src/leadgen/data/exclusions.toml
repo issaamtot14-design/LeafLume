@@ -1,0 +1,3 @@
+names = ["british gas", "homeserve", "pimlico plumbers", "wickes", "balfour beatty", "barratt developments", "persimmon homes", "taylor wimpey", "kier group", "travis perkins", "howdens joinery"]
+accounts = ["dormant", "group", "full", "medium", "large", "audit exemption subsidiary"]
+agents = ["accountant", "company formations", "formation agent", "registered office", "virtual office", "care of", "c/o", "accountancy", "companies house default address"]

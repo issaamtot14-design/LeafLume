@@ -1,0 +1,2 @@
+Keep this file with the program. It enables the included Private and Leads folders.
+An explicit LEADS_HOME overrides the portable folder settings.

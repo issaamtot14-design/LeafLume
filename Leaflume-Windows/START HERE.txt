@@ -1,0 +1,51 @@
+LEAFLUME    /    Windows edition    /    1.13
+
+ONE-TIME SETUP
+
+1. Extract the whole ZIP to a new local folder. Keep leadgen, Private and
+   Leads together. Run the shortcuts from the extracted Leaflume folder.
+   Choose a permanent location before your first real run.
+
+2. Double-click "1 - Add API key.cmd" whenever you have the key.
+   Notepad opens Private\.env. Paste the key after CH_API_KEY= on the
+   first line. Press Ctrl+S, then close Notepad. Leave it blank for now
+   if you just want to check the installation. Do not change the filename.
+
+3. Double-click "2 - Check setup.cmd". First setup needs internet access
+   for Python and packages. If uv is missing, the shortcut offers to install
+   it using Windows Package Manager. Reopen the shortcut after installing uv.
+   The program checks for a key without displaying it or using it online.
+
+4. Open the extracted Leaflume folder in Codex or Claude Code.
+   For a first check you can paste the following instruction.
+
+   Read AGENTS.md and follow the included Windows setup. Check Leaflume
+   locally without displaying my key. Tell me what is still needed for
+   live research. Do not start a campaign or change approvals.
+
+WHAT GOES WHERE
+
+leadgen    Program and instructions.
+Private    Your .env, config.toml and local database. Keep these private.
+Leads      Your two Excel workbooks and matching CSVs after the first
+           reviewed batch. This folder starts empty.
+
+BEFORE LIVE RESEARCH
+
+The key can stay blank for offline checks. For live Companies House
+lookups, supply a REST key and a genuine public HTTPS contact page in
+LEADS_CONTACT_URL. Review the settings and permissions in Private\config.toml
+and leadgen\COMPLIANCE.md. Online access and campaign approval start off.
+The program never sends emails or makes calls.
+
+SAFETY AND UPDATES
+
+Do not share the filled .env, upload your Private folder or paste a key
+into chat. Keep the active database out of cloud sync folders.
+If you have an existing lead database, keep using it and preserve its
+contact history and exclusions. Never extract a fresh ZIP over your live
+Private folder. An existing LEADS_HOME setting takes priority.
+
+If Windows cannot open a shortcut, open Private\.env with Notepad
+directly. For setup, ask Codex to run uv sync --locked --python 3.12
+and uv run --no-sync python check_setup.py from inside leadgen.

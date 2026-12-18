@@ -1,0 +1,8 @@
+Private/
+Leads/
+leadgen/work/
+*.env
+*.sqlite*
+*.log
+*.csv
+*.xlsx

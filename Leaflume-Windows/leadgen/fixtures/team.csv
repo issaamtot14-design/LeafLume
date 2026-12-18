@@ -1,0 +1,4 @@
+id,employees,as_of,source
+ch:ZZ000001,2,2025-12-31,fixture:synthetic-small
+ch:ZZ000002,20,2025-12-31,fixture:synthetic-boundary
+ch:ZZ000003,21,2025-12-31,fixture:synthetic-over-limit

@@ -1,0 +1,50 @@
+# Copy to config.toml in your working directory. Omitted options use the defaults.
+database = ".leads/leads.sqlite"
+online = false
+# Set LEADS_CONTACT_URL for online mode. Add CH_API_KEY for Companies House REST checks.
+# Confirm the campaign LIA, notice procedure and subscriber checks before enabling contact.
+lia_approved = false
+allow_named = false
+ni_licensed = false
+# Permit only domains whose automated use you have reviewed. No wildcards.
+permitted_domains = []
+osm_file = "united-kingdom-latest.osm.pbf"
+screen_days = 28
+retention_days = 365
+max_employees = 20
+max_sites = 500
+psi_shortlist = 0
+psi_per_minute = 30
+concurrency = 48
+# Optional overrides for the packaged taxonomy and exclusions
+# trades_file = "trades.toml"
+# exclusions_file = "exclusions.toml"
+
+[weights]
+no_site = 40
+broken_site = 35
+social_only = 35
+not_mobile = 20
+no_https = 15
+slow = 10
+outdated = 10
+new_business = 10
+reachable = 10
+[ttl]
+ch = 30
+dns = 7
+audit = 30
+negative = 7
+psi = 30
+postcodes = 90
+robots = 1
+[limits]
+# [per run, per UTC day]
+ch = [500, 3000]
+postcodes = [250, 1500]
+bulk = [4, 8]
+overture = [96, 192]
+psi = [10, 50]
+dns = [12000, 50000]
+web = [3000, 12000]
+places = [0,0]

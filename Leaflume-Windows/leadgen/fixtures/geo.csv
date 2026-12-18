@@ -1,0 +1,5 @@
+postcode,latitude,longitude,county,region,district,source
+LS1,53.798,-1.549,West Yorkshire,Yorkshire and the Humber,Leeds,fixture:synthetic
+LS1 1AA,53.796,-1.548,West Yorkshire,Yorkshire and the Humber,Leeds,fixture:synthetic
+LS6 1AB,53.821,-1.571,West Yorkshire,Yorkshire and the Humber,Leeds,fixture:synthetic
+BS1 1AA,51.456,-2.59,Bristol,South West,Bristol,fixture:synthetic

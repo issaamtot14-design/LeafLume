@@ -1,0 +1,16 @@
+.env
+.venv/
+*.sqlite*
+.leads/
+config.toml
+*.log
+__pycache__/
+.*cache*/
+build/
+dist/
+*.csv
+*.zip
+*.pbf
+!fixtures/*.csv
+work/
+*.xlsx
